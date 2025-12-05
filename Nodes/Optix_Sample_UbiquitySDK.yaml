@@ -1,0 +1,77 @@
+Name: Optix_Sample_UbiquitySDK
+Id: g=0fac101d6ad4b7121526f1aa7e10ad62
+Type: ProjectFolder
+Children:
+- Name: Localization
+  Id: g=b92ae56372d0e071c31d82167dd36c14
+  Type: PropertyGroup
+  Children:
+  - Name: Locales
+    Id: g=0a068428ed6aa963119e5deaf817b30f
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: LocaleFallbackList
+    Id: g=0672a077095a543ad2ae9f54ac2fef87
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+- Name: Authentication
+  Id: g=9970113ec39b46aa2a11fb4bdc5ce22a
+  Type: PropertyGroup
+  Children:
+  - Name: DefaultUserFolder
+    Id: g=a2768597aafa463f841ad46daf30f5ea
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Optix_Sample_UbiquitySDK/Security/Users"
+    Children:
+    - Name: Kind
+      Id: g=4bdac6eaec07356badb3a0254baeb082
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
+- Name: PasswordPolicy
+  Id: g=cd44f34c90a91c9ed4275d5af8541d3b
+  Type: PasswordPolicy
+  Children:
+  - Name: MaximumPasswordAge
+    Id: g=43c0c5f33944fba079b6277dc0c24e5d
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: EnforcePasswordHistory
+    Id: g=7fcfeb909831a2c1d60b186faa6fa47e
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 1
+  - Name: MinimumPasswordAge
+    Id: g=08356410ba59905aa955711399470f7e
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: MinimumPasswordLength
+    Id: g=88b28a299d39685b158f079a011b118f
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 8
+- Name: AlarmConfiguration
+  Id: g=2476b4358cfd3ddebe14b4a383ec5e19
+  Type: PropertyGroup
+- File: UI/UI.yaml
+- File: Model/Model.yaml
+- File: Converters/Converters.yaml
+- File: Alarms/Alarms.yaml
+- File: Recipes/Recipes.yaml
+- File: Loggers/Loggers.yaml
+- File: DataStores/DataStores.yaml
+- File: Reports/Reports.yaml
+- File: 'OPC-UA/OPC-UA.yaml'
+- File: CommDrivers/CommDrivers.yaml
+- File: NetLogic/NetLogic.yaml
+- File: Security/Security.yaml
+- File: System/System.yaml
+- File: Translations/Translations.yaml
+- File: Retentivity/Retentivity.yaml

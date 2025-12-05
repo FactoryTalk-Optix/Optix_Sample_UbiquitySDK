@@ -1,0 +1,172 @@
+Name: NetLogic
+Id: g=234bc9eee6656c8e5f011e9ca852df22
+Type: NetLogicCategoryFolder
+Children:
+- Name: UbiquityHandler
+  Id: g=2397c9a1ff6e08429510bb7429a4098a
+  Type: NetLogic
+  Children:
+  - Name: CurrentUserLogged
+    Id: g=e347381dd8fe9c8f2db22e7785138d73
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: CurrentDomain
+    Id: g=092bd7d0d58f44b864662805c6bf40a5
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: CurrentDevicePath
+    Id: g=8acca9d5b5c03d25b9e2a78733f96c6e
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: CurrentDeviceName
+    Id: g=58a0233b3e3d567d8336fc2871f14755
+    Type: BaseDataVariableType
+    DataType: String
+  - Class: Method
+    Name: LoginWithDomain
+    Id: g=f065b9138265441c7a91088d6617b3f5
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=7ec4256923a87bb070ad69da4012e087
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"domain","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"username","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"password","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: LoginWithEmail
+    Id: g=6f80e0cbff346734d0a5b97314655da1
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=24acfe6e9b9f2b941a3dffdc4ddcd83c
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"email","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"password","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: LogoutCurrentUser
+    Id: g=f2fe424c8de404630b58b79103368300
+  - Class: Method
+    Name: GetDomainDevices
+    Id: g=8efa172adff06a07e73b8c7905e17dde
+  - Name: SelectedDeviceFromList
+    Id: g=d17f1c6b6413a88dd1849a1df50488ff
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=75f42adc9798dcdfbfc6a933c9800b49
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Objects/Optix_Sample_UbiquitySDK/Model/_Types/UbiquityDevice"
+  - Name: LoginProcessOn
+    Id: g=514ce98008a2a9d34a4a620cf1783783
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: ConnectToSelectedDevice
+    Id: g=dd4180d9997ed575f81516c18d30af7b
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=f0189c1fec3db197154fdc5a367d0a6d
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"device","DataType":{"Id":14},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Name: ConnectionProcessOn
+    Id: g=815b3291c33e381fca6515c4e962db15
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: DisconnectFromCurrentDevice
+    Id: g=6ef5eb1b8c51a28dcfa8ab7d55cfa82f
+  - Name: VPNActive
+    Id: g=96d55c0ffec9aae861f96a03132298f1
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: ConnectVPN
+    Id: g=8ff7da9d0b7f849d53129d246cc6d8cf
+  - Class: Method
+    Name: DisconnectVPN
+    Id: g=475e780ec8c97a7bf55a3d1d06395bce
+  - Class: Method
+    Name: GetProcessList
+    Id: g=ec353fb0368db30b842cceb1d7001e0c
+  - Class: Method
+    Name: DownloadFileFromDevice
+    Id: g=abeb399f080a990013881a46e9138965
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=b5b1891126ff4bfedabff5429473bbc4
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"localDestinationPath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"remoteFilePath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"fileTransferBehavior","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Id: g=e63d0cd7dffeb5db0ebd0efbc055486b
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"operationResult","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: UploadFileToDevice
+    Id: g=02c1832f8b2aa317dc0d9e67ae13a963
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=09d8befce220194a922689e8bea7f07f
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"localFilePath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"remoteDestinationPath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"fileTransferBehavior","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Id: g=99d85088d25afecc086b8b33857339cd
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"operationResult","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Name: FileTransferProcessOn
+    Id: g=5db221e777c16cda9c1a7bbef7eb24f9
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: VPNConnectionProcessOn
+    Id: g=1df1179e8212b776e7b3886e32dffbb4
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: SDKAvaiable
+    Id: g=2b43c7fc8711065e2685c2dae6c95161
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Class: Method
+    Name: GetRemoteDesktopLink
+    Id: g=abf77bdbf9d02b4fc728d01ba8791fc3
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=1404308513fbaee2b1421d00fed49d7a
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"device","DataType":{"Id":14},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Id: g=a92c17596b677b62bfcf453b6380c3b6
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"urlReturn","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]

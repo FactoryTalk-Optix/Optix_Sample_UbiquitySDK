@@ -1,0 +1,24 @@
+Name: 'OPC-UA'
+Id: g=d1afb586ebce454c589e32b75921f459
+Type: OPCUACategoryFolder
+Children:
+- Name: OPCUAServer
+  Id: g=4668d2ee5f8a0cd1d61e746a7ecd7a49
+  Type: OPCUAServer
+  Children:
+  - Name: EndpointURL
+    Id: g=87b23917d80c5d99c8a5eb4c2729ab84
+    Type: PropertyType
+    DataType: ResourceUri
+    Value: "opc.tcp://localhost:59100"
+  - Name: NodesToPublish
+    Id: g=f40b7294887c7ce5cd10db5fd5168f52
+    Type: BaseObjectType
+  - Name: MinimumMessageSecurityMode
+    Id: g=4cea0acfbbcc6998c2708ac6da61e38c
+    Type: PropertyType
+    DataType: MessageSecurityModeEnum
+  - Name: MinimumSecurityPolicy
+    Id: g=f3c40365fb0ea49620c6cb1996c6e0d0
+    Type: PropertyType
+    DataType: SecurityPolicyEnum

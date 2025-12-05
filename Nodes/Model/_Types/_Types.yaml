@@ -1,0 +1,96 @@
+Name: _Types
+Id: g=c82ee985123970afb548f4f582b34b45
+Type: FolderType
+Children:
+- Name: UbiquityDevice
+  Id: g=c4a904d5403c9d2da588aff7f0d279b5
+  Supertype: BaseObjectType
+  Children:
+  - Name: Name
+    Id: g=0dd3fc0b89fb22283dffc0e5fa7a2dbf
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: Id
+    Id: g=3d6e4aedac98abe335d370ecdd41331f
+    Type: BaseDataVariableType
+    DataType: Guid
+  - Name: IsOnline
+    Id: g=331a2368b6ce7323eff3860582f3246a
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: PublicIP
+    Id: g=c3db8e28a0914b99967aa4736c74dc4a
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: RuntimeVersion
+    Id: g=71241097a2ada92fe8624f3332eb981f
+    Type: BaseDataVariableType
+    DataType: String
+  - Name: AllowedOperations
+    Id: g=59a3e4885d2bffaa982d64355138567a
+    Type: BaseDataVariableType
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Name: SystemCapabilities
+    Id: g=91636ed768381e11bcc1c398d8c37a42
+    Type: BaseDataVariableType
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Name: VPNAllowed
+    Id: g=2cb47a7c29209340a7eae96ca3aee494
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: RemoteDesktopAllowed
+    Id: g=99918896ee516a421ab09972efc8492a
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: OSType
+    Id: g=a5ffbdb1c7766d9f586ffde4f24d728b
+    Type: BaseDataVariableType
+    DataType: String
+- Class: DataType
+  Name: FileTransferBehavior
+  Id: g=2c8ab675cb484f5d38a61b83d7c7d10e
+  Supertype: Enumeration
+  EnumDefinition: 
+   {
+    "Name": "FileTransferBehavior",
+    "DataType": {
+     "IdType": 2,
+     "Id": "2c8ab675cb484f5d38a61b83d7c7d10e",
+     "Namespace": 16
+    },
+    "Fields": [{
+      "Name": "Value0",
+      "Value": 0,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "Cancel"
+      }
+     },{
+      "Name": "Value1",
+      "Value": 1,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "Overwrite"
+      }
+     },{
+      "Name": "Value2",
+      "Value": 2,
+      "DisplayName": {
+       "LocaleId": "en-US",
+       "Text": "Skip"
+      }
+     }]
+   }
+  Children:
+  - Name: ns=0;EnumValues
+    Id: g=07b07e4648df2d40aac4a566ab19edc2
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"LocaleId":"en-US","Text":"Cancel"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"LocaleId":"en-US","Text":"Overwrite"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"LocaleId":"en-US","Text":"Skip"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]

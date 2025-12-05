@@ -1,0 +1,120 @@
+Name: DataStores
+Id: g=49b49ee00d6e8597fcbef5b0328a84f9
+Type: DataStoresCategoryFolder
+Children:
+- Name: DeviceTemporary
+  Id: g=712fd6166df646059662f3878147c1ae
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=7a6d25d2803374c14fb91c70031f2aaf
+    Type: BaseObjectType
+    Children:
+    - Name: ProcessList
+      Id: g=c5fbfa3c02628eb596f75d011155d307
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=19;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=19;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=19;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=19;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=2ac7ed71e5365ff87be6566fb059078c
+        Type: BaseObjectType
+        Children:
+        - Name: Pid
+          Id: g=cc5b467f5b2f70fe7c5e030d26a9b67f
+          Type: StoreColumn
+          DataType: UInt32
+        - Name: Name
+          Id: g=47f2ac3ab33e96b46cf23fead2d08101
+          Type: StoreColumn
+          DataType: String
+        - Name: CpuUsage
+          Id: g=36cd38e6a450db96b2be10d655bea89d
+          Type: StoreColumn
+          DataType: Float
+        - Name: MemoryUsage
+          Id: g=2dc926ecbbb9e7e77f3667bd708f0f87
+          Type: StoreColumn
+          DataType: Float
+  - Class: Reference
+    Target: ns=21;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=21;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=f3f69e28b07834fd9df183704554f946
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=991a65ecd4e9a7c963fd46d3c7ecda1d
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=0bc24919eb2fcd719863114e561ef496
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=752553d5b1fd1ea1f6b18d813abe6cc8
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=19;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=19;i=59
+    Direction: Forward
+  - Name: InMemory
+    Id: g=2b8ae331a41a51a3388692e8677db857
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Filename
+    Id: g=a8a4fe1e963f942226940ffee9bdfbe9
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DeviceTemporary"

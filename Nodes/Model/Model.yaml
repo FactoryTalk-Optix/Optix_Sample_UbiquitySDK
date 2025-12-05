@@ -1,0 +1,6 @@
+Name: Model
+Id: g=8eaa01f2a9e0343551ae8630832237f5
+Type: ModelCategoryFolder
+Children:
+- File: _Types/_Types.yaml
+- File: UbiquityDomainData/UbiquityDomainData.yaml

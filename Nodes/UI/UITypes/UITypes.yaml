@@ -1,0 +1,7 @@
+Name: UITypes
+Id: g=798ea3fa33c9a57fb3b7d8a583cbc464
+Type: FolderType
+Children:
+- File: Components/Components.yaml
+- File: Screens/Screens.yaml
+- File: Dialogs/Dialogs.yaml

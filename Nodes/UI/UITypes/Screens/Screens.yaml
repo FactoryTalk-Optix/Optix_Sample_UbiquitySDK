@@ -1,0 +1,9 @@
+Name: Screens
+Id: g=20cca9661c872a84841a5c5a935715f5
+Type: FolderType
+Children:
+- Name: MyBaseScreen
+  Id: g=2206ec081f665b7bfd41de2160849481
+  Supertype: Screen
+  DisplayName: {"LocaleId":"en-US","Text":"Base Screen"}
+  ReferenceType: HasComponent
