@@ -15,3 +15,6 @@ ProjectFiles/UserDefinedModule.xml
 !README.md
 !LICENSE
 !*.optixt
+
+!CONTRIBUTING.md
+!SECURITY.md
